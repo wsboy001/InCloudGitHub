@@ -1,0 +1,24 @@
+{
+  "project_name": "InCloudGitHub",
+  "max_free_nodes": 40,
+  "allowed_countries": ["JP", "KR", "HK", "SG"],
+  "http_test_url": "https://cp.cloudflare.com/generate_204",
+  "trace_url": "https://cp.cloudflare.com/cdn-cgi/trace",
+  "http_timeout_seconds": 12,
+  "max_parallel_tests": 4,
+  "free_nodes_group": "自动优选",
+  "warp_group": "WARP优选",
+  "warp": {
+    "port": 2408,
+    "mtu": 1280,
+    "dns": ["1.1.1.1", "8.8.8.8"],
+    "endpoint_scan_cidrs": [
+      "162.159.192.0/24",
+      "162.159.193.0/24",
+      "162.159.195.0/24"
+    ],
+    "trials_per_endpoint": 4,
+    "selected_endpoint_count": 3,
+    "strategy": "fallback"
+  }
+}
